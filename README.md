@@ -3,7 +3,7 @@
 Electrical Engineering student at Wrocław University of Science and Technology · music producer · Wrocław, PL
 
 ### What I'm building
-- 🎛️ **PHASOR ONE**: a standalone DSP hardware synthesizer on Teensy 4.1, with custom PCBs
+- 🎛️ **PHASOR ONE**: a standalone DSP hardware synthesizer on Teensy 4.1, with custom PCBs · [code](https://github.com/oskarkabzinski-star/phasor-one)
 - 🎹 **Studio automation**: tools and scripts around my FL Studio workflow
 
 ### Toolbox
